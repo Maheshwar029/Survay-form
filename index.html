@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Survey Form</title>
+     <style>
+          body {
+               font-family: Arial, sans-serif;
+               background-color: #6495ED;
+               display: flex;
+               flex-direction: column;
+               align-items: center;
+               justify-content: center;
+               height: 100%;
+               text-align: center;
+          }
+
+          #survey-form {
+               background: whitesmoke;
+               padding: 20px;
+               border-radius: 10px;
+               box-shadow: 0 4px 8px rgb(0, 0, 0);
+               width: 100%;
+               max-width: 400px;
+               color: black;
+               text-align: left;
+               position: relative;
+          }
+
+          h1 {
+               font-size: 28px;
+               color: #1d1d1d;
+               margin-bottom: 10px;
+               font: bolder;
+          }
+
+          p {
+               color: #1d1d1d;
+               margin-bottom: 20px;
+               font: bolder;
+
+          }
+
+          label {
+               display: block;
+               margin-bottom: 5px;
+               color: #000000;
+          }
+
+          input,
+          select,
+          textarea {
+               width: calc(100% - 22px);
+               padding: 10px;
+               margin-bottom: 15px;
+               border: 1px solid #000000;
+               border-radius: 5px;
+               background-color: whitesmoke;
+          }
+
+          input[type="radio"],
+          input[type="checkbox"] {
+               width: auto;
+               margin-right: 10px;
+               color: black;
+          }
+
+          button {
+               background-color: #4CAF50;
+               color: rgb(255, 255, 255);
+               padding: 10px 20px;
+               border: none;
+               border-radius: 5px;
+               cursor: pointer;
+               display: block;
+               margin: 20px auto 0;
+          }
+
+          button:hover {
+               background-color: #45a049;
+          }
+     </style>
+</head>
+
+<body>
+     <h1 id="title">Survey Form</h1>
+     <p id="description">Please fill out this survey to help us improve our services.</p>
+
+     <form id="survey-form">
+          <label id="name-label" for="name">Name:</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required><br>
+
+          <label id="email-label" for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+
+          <label id="number-label" for="number">Age:</label>
+          <input type="number" id="number" name="age" min="10" max="100" placeholder="Enter your age"><br>
+
+          <label for="dropdown">Select your role:</label>
+          <select id="dropdown" name="role">
+               <option value="student">Student</option>
+               <option value="teacher">Teacher</option>
+               <option value="developer">Developer</option>
+               <option value="other">Other</option>
+          </select><br>
+
+          <label>Would you recommend us?</label><br>
+          <input type="radio" name="recommend" value="yes" checked> Yes<br>
+          <input type="radio" name="recommend" value="no"> No<br><br>
+
+          <label>What do you like about us? (Check all that apply)</label><br>
+          <input type="checkbox" name="features" value="quality"> Quality<br>
+          <input type="checkbox" name="features" value="support"> Support<br>
+          <input type="checkbox" name="features" value="usability"> Usability<br><br>
+
+          <label for="comments">Additional Comments:</label><br>
+          <textarea id="comments" name="comments" rows="4" cols="50"
+               placeholder="Enter your comments here..."></textarea><br>
+
+          <button type="submit" id="submit">Submit</button>
+     </form>
+</body>
+
+</html>
